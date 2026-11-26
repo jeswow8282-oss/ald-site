@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/Base.astro
 title: "Newborn Screening"
-description: "Newborn screening for ALD: why timing decides outcome, how the test works, international status, and why Korea does not screen for ALD."
+description: "Newborn screening for ALD: why timing decides outcome, how the test works, international status, and how ALD screening is in fact performed in Korea."
 ---
 
 ALD has a feature that sets it apart from many rare diseases.
@@ -52,9 +52,9 @@ The second tier exists to reduce false positives. A first-tier flag does not mea
 
 **Japan and Italy** — pilot programmes are running.
 
-**Korea** — see below.
+**Korea** — ALD screening **is performed**, inside the national newborn screening benefit. See below.
 
-## 4. Korea does not screen for ALD
+## 4. Korea — screening happens, but not as a named programme
 
 <!-- 갱신블록 -->
 
@@ -81,15 +81,25 @@ Testing is performed within 28 days of birth, with one covered test for a well n
 | Carbohydrate | 1 |
 | **Total** | **57** |
 
-**Adrenoleukodystrophy appears nowhere in this list.**
+**Adrenoleukodystrophy appears nowhere in this list.** Yet **ALD screening is in fact being performed in Korea.** The list of conditions published in the programme guide and the analytes actually measured are not the same thing.
 
-International reviews of ALD newborn screening likewise list the United States, Taiwan and the Netherlands as screening, with pilots in Japan and Italy — **and do not include Korea.**
+### Why the list and the test differ
 
-### There is a technical reason as well
+**The health insurance benefit is defined by the test performed, not by a closed list of diseases.** The benefit codes are D5190, D5191 and D5192. In October 2018 the 6 government-supported conditions and the previously uncovered tandem mass panel were brought together under the benefit; in January 2024 six lysosomal storage disorders were integrated. **The regulation does not fix disease names.** Which analytes are measured, and how many, is determined by the laboratory performing the test.
 
-The expanded panel uses tandem mass spectrometry to measure **amino acids and acylcarnitines**. **C26:0-LPC is not among them, and requires a separate liquid chromatography–tandem mass spectrometry assay.**
+**Korean laboratory first-tier screening panels include X-linked adrenoleukodystrophy.** C26:0-LPC and the C26/C22 ratio are measured, and a result above the cut-off leads to a repeat sample and confirmatory testing. Because this sits inside the benefit, **there is no separate cost to the family.**
 
-So this is **not a matter of adding one more analyte to an existing run. It requires adding a distinct test.**
+The measurement itself is a separate one. Amino acids and acylcarnitines are read by tandem mass spectrometry, whereas **C26:0-LPC requires liquid chromatography–tandem mass spectrometry.** It can be run on the same dried blood spot.
+
+| | |
+|---|---|
+| Conditions listed in the national programme guide | ALD **absent** |
+| Analytes in the laboratory's screening panel | ALD **included** |
+| Cost to the family | **None** (covered) |
+
+International reviews of ALD newborn screening list the United States, Taiwan and the Netherlands as screening, with pilots in Japan and Italy — **and do not include Korea.** Because the screening sits inside a covered test rather than a programme that names the disease, it appears not to have been counted in those tallies.
+
+> Whether every Korean laboratory uses the same panel is being confirmed, and this page will be updated when it is.
 
 ### Two things that are easy to confuse
 
@@ -106,11 +116,11 @@ Two entries in the Korean panel look, at a glance, as though ALD might already b
 
 **② "Congenital adrenal insufficiency"** appears among the 3 endocrine conditions. That entry refers to **congenital adrenal hyperplasia (CAH)**, which is a different cause of adrenal failure from the one seen in ALD.
 
-**Having completed Korean newborn screening does not mean a child has been screened for ALD.**
+**Both of these are distinct from ALD, and neither is what detects it.** What detects ALD is the C26:0-LPC measurement described above.
 
-### Getting tested another way
+### Where to check
 
-Even outside the national panel, ALD screening or *ABCD1* testing can sometimes be obtained privately through individual hospitals or laboratories.
+Which laboratory the sample is sent to, and whether that laboratory's screening panel includes ALD, is **something the hospital where the birth is planned can confirm.**
 
 Where **a family member already has ALD**, this is not screening at all but diagnostic testing, and proceeds independently of the national programme.
 
@@ -160,14 +170,14 @@ Girls carrying an *ABCD1* variant are at essentially no risk of cerebral disease
 
 - ALD is a rare disease in which **the timing of detection determines the outcome**
 - The method is established, and **adds no burden to the infant**
-- The United States, Taiwan and the Netherlands screen; Japan and Italy are piloting
-- **Korea's national panel of 57 conditions does not include ALD**
+- The United States, Taiwan and the Netherlands screen as national programmes; Japan and Italy are piloting
+- **ALD screening is performed in Korea as well.** There is no programme that names the disease, but C26:0-LPC is measured inside the covered newborn screening test, **at no separate cost to the family**
 - Introduction has to be designed **together with the surveillance that follows it**
 
 ---
 
-*Based on the 2022 international consensus recommendations (*Neurology*), the Korean Ministry of Health and Welfare's 2026 Maternal and Child Health Programme Guide, and published research. Sources are indicated in the text.*
+*Based on the 2022 international consensus recommendations (*Neurology*), the Korean Ministry of Health and Welfare's 2026 Maternal and Child Health Programme Guide, the health insurance benefit codes (D5190, D5191, D5192), and published research. Sources are indicated in the text.*
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 26 November 2026*
 
 *This page provides general medical information and does not replace care for an individual patient.*
