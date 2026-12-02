@@ -18,8 +18,9 @@ Research relating to ALD carried out in Korea. Each entry links to the original 
 
 Cells from a patient with ALD were reprogrammed into induced pluripotent stem cells, and the *ABCD1* variant `c.1534G>A` was corrected by **homology-directed repair** using CRISPR/Cas9 with a single-stranded oligodeoxynucleotide donor. Normal ALD protein (ALDP) expression was restored after correction.
 
-- *bioRxiv*, 2020
-- → [Read the paper](https://www.biorxiv.org/content/10.1101/2020.02.23.962118v1)
+- *Stem Cell Research*, 2022
+- → [Read the paper](https://doi.org/10.1016/j.scr.2022.102664) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35042083/)
+- First released as a 2020 *bioRxiv* [preprint](https://www.biorxiv.org/content/10.1101/2020.02.23.962118v1).
 
 ### In vivo gene editing via homology-independent targeted integration &nbsp;`END`
 
@@ -90,4 +91,4 @@ For research enquiries, please use the [contact page](/en/contact).
 
 ---
 
-*Last reviewed: 7 August 2026*
+*Last reviewed: 2 December 2026*

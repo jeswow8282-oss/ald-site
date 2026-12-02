@@ -20,8 +20,9 @@ ALD 환자에게서 얻은 세포를 유도만능줄기세포(iPSC)로 만든 �
 
 ALD 환자 유래 iPSC에 대한 유전체 교정을 시도한 초기 연구에 해당합니다.
 
-- *bioRxiv*, 2020
-- → [원문 보기](https://www.biorxiv.org/content/10.1101/2020.02.23.962118v1)
+- *Stem Cell Research*, 2022
+- → [원문 보기](https://doi.org/10.1016/j.scr.2022.102664) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35042083/)
+- 2020년 *bioRxiv* [프리프린트](https://www.biorxiv.org/content/10.1101/2020.02.23.962118v1)로 먼저 공개된 연구입니다.
 
 ### 상동성 비의존 표적 삽입(HITI)을 이용한 생체 내 유전자 교정 &nbsp;`END`
 
@@ -92,4 +93,4 @@ ALD 환자 유래 iPSC에 대한 유전체 교정을 시도한 초기 연구에 
 
 ---
 
-*최종 검토일: 2026년 8월 7일*
+*최종 검토일: 2026년 12월 2일*
