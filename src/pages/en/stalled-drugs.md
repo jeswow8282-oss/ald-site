@@ -1,14 +1,14 @@
 ---
 layout: ../../layouts/Base.astro
 title: "Drug programmes that stalled"
-description: "Four ALD drug programmes went quiet. Not one of them stopped because the drug failed. A record assembled from company statements and trial registries."
+description: "Five ALD drug programmes went quiet. Not one of them stopped because the drug failed. A record assembled from company statements and trial registries."
 ---
 
 Several ALD drug programmes have gone quiet. This page sets out how far each one went and why it stopped, using only company statements and clinical trial registries.
 
 > **Before the detail**
 >
-> Of the four programmes below, **not one stopped because the drug did not work.** The reasons on record are money and corporate direction.
+> Of the five programmes below, **not one stopped because the drug did not work.** The reasons on record are money and corporate direction.
 >
 > Approved treatment and active trials are covered on the [Treatment](/en/treatment) and [Clinical Trials](/en/clinical-trials) pages.
 
@@ -22,6 +22,7 @@ Several ALD drug programmes have gone quiet. This page sets out how far each one
 | **VK0214** | **Phase 1b completed**, adult AMN | No next step | No company statement. Company focus moved elsewhere |
 | **OP-101** | Phase 1 | Absent from company pipeline | No discontinuation stated. Company moved to ophthalmology |
 | **PXL065** | Phase 2a **ready** | **Alive, waiting** | Company states it is **"subject to financing"** |
+| **SBT101** | Phase 1/2, adult AMN, **9 patients dosed** | **Terminated** | Registry: **"business/strategic reasons… no safety concerns"** |
 
 ---
 
@@ -50,7 +51,7 @@ The rationale rested on animal work reporting reduced very long chain fatty acid
 
 **What it is.** A different compound using the same strategy as sobetirome (selective TRβ agonist). Taken by mouth.
 
-**How far it went.** This programme went the furthest of the four.
+**How far it went.** This is among the furthest of the five — **the only oral drug here to complete a placebo-controlled trial and publish the result.**
 
 | Date | Event |
 |---|---|
@@ -109,19 +110,43 @@ So this is not a discontinued programme but one that has not been able to start.
 
 ---
 
-## What the four have in common
+## 5. SBT101 — adult AMN gene therapy, shelved after patients had been dosed
+
+**What it was.** A working copy of *ABCD1* carried in an AAV9 vector and given **directly into the spinal fluid**. The developer was SwanBio Therapeutics. Unlike the four above, it was designed for **adult AMN** — treatments aimed at the spinal cord disease of adults, rather than at cerebral disease, are uncommon.
+
+**How far it went.** A Phase 1/2 trial (NCT05394064, named PROPEL) began in November 2022: randomised, blinded, dose escalation, two dose levels. **Nine patients were dosed.**
+
+**What happened.** The trial was terminated in 2025. The reason given in the registry reads:
+
+> **"The SBT101 program for AMN was terminated for business/strategic reasons, and there were no safety concerns."**
+> — ClinicalTrials.gov, reason study stopped
+
+**This trial did report.** Participant flow and adverse event data are posted on the registry; 8 of the 9 dosed patients completed. That stands in contrast to sobetirome, which never enrolled anyone.
+
+---
+
+## What the five have in common
 
 | Reason for stopping | Programmes |
 |---|---|
 | **Money** | Sobetirome (registry reason "No funding") · PXL065 ("subject to financing") |
-| **Corporate direction** | VK0214 (company focus moved to obesity) · OP-101 (company moved to ophthalmology) |
+| **Corporate direction** | VK0214 (company focus moved to obesity) · OP-101 (company moved to ophthalmology) · **SBT101** (registry reason "business/strategic") |
 | **Lack of effect** | **None** |
+| **Safety** | **None** — for SBT101 the registry states explicitly that *"there were no safety concerns"* |
 
 **The record does not say "ALD drugs do not work." It says "ALD drugs stop before they finish."** Those are entirely different statements.
 
 There are structural reasons for this. ALD has few patients, and the measures of benefit — MRI findings, walking ability — change **slowly**. Trials therefore take a long time and cost a great deal. Where the same company also works in obesity or liver disease, with far larger patient numbers, resources move there.
 
 And even so, **one cerebral ALD treatment did finish, and was authorised in Europe in September 2026.** That is set out on the [treatment page](/en/treatment#3-leriglitazone).
+
+### If you have adult AMN
+
+**Three of the five above (VK0214, PXL065, SBT101) were aimed at adult AMN, and all three stopped.** That does not mean nothing is running.
+
+A **Phase 2/3 trial of dimethyl fumarate** (NCT06513533) is under way in 40 patients with AMN — a drug used in multiple sclerosis, applied here to AMN. It started in April 2024. **Enrolment has closed.** The primary measure is a postural sway test, assessed at 12 and 24 months, and the registry gives **March 2028** as the primary completion date.
+
+All active trials are listed on the [clinical trials page](/en/clinical-trials). *(As of 3 December 2026. Trial status changes frequently.)*
 
 ---
 
@@ -132,12 +157,13 @@ And even so, **one cerebral ALD treatment did finish, and was authorised in Euro
 - VK0214 — four press releases issued by the developer, and its current pipeline page. The figures in the table are those published in the releases
 - OP-101 — the developer's homepage, pipeline, technology and news pages (read 3 December 2026)
 - PXL065 — the developer's homepage, pipeline and rare disease pages (read 3 December 2026)
+- SBT101 — ClinicalTrials.gov record (termination status, verbatim reason, number actually dosed, posted results)
 - Leriglitazone authorisation — **authorisation status and indication wording confirmed directly** on the European Medicines Agency's own page
 
 **Not verified**
 - **Neither company has stated the current status of its ALD programme** for OP-101 or PXL065. What is above is as far as their public material goes
 - Why the two registries record different reasons for the sobetirome trial ending
-- **None of these four drugs is available in Korea, and no plan to bring any of them in has been confirmed.** No application for Korean approval has been filed for any of them
+- **None of these five drugs is available in Korea, and no plan to bring any of them in has been confirmed.** No application for Korean approval has been filed for any of them
 
 **This page is not intended to recommend or discourage any treatment.** Decisions about treatment rest with the treating clinicians.
 
@@ -148,6 +174,8 @@ And even so, **one cerebral ALD treatment did finish, and was authorised in Euro
 **Trial registries**
 - [ClinicalTrials.gov NCT03196765](https://clinicaltrials.gov/study/NCT03196765) — sobetirome (NV1205) Phase 1/2
 - [EU Clinical Trials Register 2017-001684-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001684-21/GB)
+- [ClinicalTrials.gov NCT05394064](https://clinicaltrials.gov/study/NCT05394064) — SBT101 (PROPEL) Phase 1/2
+- [ClinicalTrials.gov NCT06513533](https://clinicaltrials.gov/study/NCT06513533) — dimethyl fumarate in AMN, Phase 2/3
 
 **Company announcements**
 - Viking Therapeutics — [clinical hold (Jan 2022)](https://ir.vikingtherapeutics.com/2022-01-24-Viking-Therapeutics-Announces-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [hold lifted (Jul 2022)](https://ir.vikingtherapeutics.com/2022-07-19-Viking-Therapeutics-Announces-FDA-Has-Lifted-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [Phase 1b results (Oct 2024)](https://ir.vikingtherapeutics.com/2024-10-09-Viking-Therapeutics-Announces-Results-from-Phase-1b-Clinical-Trial-of-VK0214-in-Patients-with-X-ALD) · [pipeline](https://vikingtherapeutics.com/pipeline/overview/)

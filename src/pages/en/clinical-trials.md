@@ -35,6 +35,8 @@ Sponsor: Minoryx Therapeutics · Started July 2023
 
 A **phase 2/3** trial in AMN. Dimethyl fumarate, used in multiple sclerosis, targets oxidative stress and neuroinflammation.
 
+Forty participants are planned and **enrolment has closed.** The primary measure is a **postural sway test** at 12 and 24 months, and the registry gives **March 2028** as the primary completion date. It is the largest therapeutic trial currently running in adult AMN.
+
 `ACTIVE_NOT_RECRUITING`
 Principal investigator: Aurora Pujol (Spain) · Started April 2024
 → [NCT06513533](https://clinicaltrials.gov/study/NCT06513533)
@@ -145,4 +147,4 @@ This page covers studies that are **currently active.** Drug programmes that wer
 
 *Compiled from ClinicalTrials.gov registrations as of 7 August 2026. Trial status and eligibility change frequently.*
 
-*Last reviewed: 3 November 2026*
+*Last reviewed: 3 December 2026*
