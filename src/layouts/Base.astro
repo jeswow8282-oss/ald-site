@@ -46,7 +46,10 @@ const NAV_KO = [
     ] },
   { href: '/diet', label: '식사요법' },
   { href: '/research', label: '연구' },
-  { href: '/clinical-trials', label: '임상연구' },
+  { label: '임상연구', href: '/clinical-trials', children: [
+      { href: '/clinical-trials', label: '진행 중인 임상연구' },
+      { href: '/stalled-drugs',   label: '개발이 멈춘 치료제' },
+    ] },
   { href: '/contact', label: '연락하기' },
   { href: '/links', label: '참조 사이트' },
   { href: '/about', label: 'About Us' },
@@ -68,7 +71,10 @@ const NAV_EN = [
     ] },
   { href: '/diet', label: 'Diet' },
   { href: '/research', label: 'Research' },
-  { href: '/clinical-trials', label: 'Clinical Trials' },
+  { label: 'Clinical Trials', href: '/clinical-trials', children: [
+      { href: '/clinical-trials', label: 'Active Trials' },
+      { href: '/stalled-drugs',   label: 'Stalled Programmes' },
+    ] },
   { href: '/contact', label: 'Contact' },
   { href: '/links', label: 'References' },
   { href: '/about', label: 'About Us' },

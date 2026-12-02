@@ -124,6 +124,14 @@ Filtering by `RECRUITING` shows only studies currently open to enrolment.
 
 ---
 
+## Programmes that stalled
+
+This page covers studies that are **currently active.** Drug programmes that were developed for ALD and then stopped are set out separately.
+
+→ **[Drug programmes that stalled](/en/stalled-drugs)** — how far four programmes went and why they stopped. Not one of them stopped because the drug failed.
+
+---
+
 ## What the status labels mean
 
 | Label | Meaning |

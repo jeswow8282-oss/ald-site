@@ -292,6 +292,8 @@ What follows is **not yet usable in people.** It summarises work presented at th
 >
 > It is set down anyway because there is a difference between **knowing what is being attempted and not knowing.**
 
+Conversely, some programmes came this far and then **stopped.** → [Drug programmes that stalled](/en/stalled-drugs)
+
 ### Nervonic acid (C24:1)
 
 A fatty-acid approach that stands as the successor to Lorenzo's oil, under development at the University of Minnesota.
