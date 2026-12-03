@@ -77,15 +77,15 @@ One further finding is worth holding onto. **Women were considerably older at th
 
 ## 4. Diagnosis
 
-**A plasma very long chain fatty acid test on its own may not be enough.** In **15–20% of women with ALD, plasma VLCFA levels are not elevated.**
+**A plasma very long chain fatty acid test on its own may not be enough.** In women, the sensitivity of VLCFA analysis is **85%** — in roughly one woman in seven, the values come back normal.
 
-Combining plasma VLCFA with **testing in skin fibroblasts identifies an abnormality in 98%.** One test alone may miss it; together, they detect almost all.
+**C26:0-lysoPC has a sensitivity above 99%.** The 2022 international recommendations put this test first for biochemical testing and state that **C26:0-lysoPC should be analysed where plasma VLCFA is normal.** It is the same marker used in newborn screening. → [Newborn screening](/en/newborn-screening)
 
-***ABCD1* genetic testing is required for confirmation.** A normal VLCFA result does not exclude ALD in a woman.
+**Confirmation is by *ABCD1* genetic testing.** A normal VLCFA result does not exclude ALD in a woman. A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
 
-A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
+**That a variant is reported and that the variant causes disease are, however, two different statements.** The recommendations hold that a new variant is considered (likely) pathogenic only **in symptomatic women with elevated biomarkers.** In women, **fibroblast studies are less informative because of heterozygosity.**
 
-**That a variant is reported and that the variant causes disease are, however, two different statements.** Where VLCFA is normal and only a variant of uncertain significance is found, pathogenicity is determined by measuring function directly in cells — a test that sometimes excludes the diagnosis of ALD.
+> Engelen M et al., *International Recommendations for the Diagnosis and Management of Patients With Adrenoleukodystrophy: A Consensus-Based Approach.* **Neurology** 2022;99(21):940-951 · [DOI: 10.1212/WNL.0000000000201374](https://doi.org/10.1212/WNL.0000000000201374)
 
 > Schackmann MJ et al., *Pathogenicity of novel ABCD1 variants: The need for biochemical testing in the era of advanced genetics.* **Mol Genet Metab** 2016;118(2):123-7 · [DOI: 10.1016/j.ymgme.2016.03.009](https://doi.org/10.1016/j.ymgme.2016.03.009)
 
@@ -122,7 +122,7 @@ Women with ALD are patients.
 - The form is **AMN-like** — gait, spasticity, sensation, bladder, bowel
 - **Cerebral disease essentially does not occur.** Routine brain MRI surveillance does not apply
 - Adrenal insufficiency is **uncommon**
-- **Plasma VLCFA alone misses 15–20%.** Combined biochemistry detects almost all; confirmation is genetic
+- **Plasma VLCFA has 85% sensitivity in women.** Where it is normal, **C26:0-lysoPC** is the next test; confirmation is genetic
 - Progression is slow, and **symptom management and rehabilitation genuinely help**
 
 ---

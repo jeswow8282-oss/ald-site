@@ -85,17 +85,15 @@ ABCD1은 X염색체에 있습니다. 여성은 X염색체가 두 개이므로, �
 
 ## 4. 진단
 
-**혈중 긴꼬리지방산(VLCFA) 검사 하나만으로는 부족할 수 있습니다.** 여성 ALD 환자의 **15~20%는 혈중 VLCFA가 정상 범위**로 나옵니다.
+**혈중 긴꼬리지방산(VLCFA) 검사 하나만으로는 부족할 수 있습니다.** 여성에서 이 검사의 민감도는 **85%**입니다. 일곱 명 중 한 명가량은 수치가 정상으로 나옵니다.
 
-혈중 VLCFA에 **피부 섬유아세포 검사를 함께 하면 98%에서 이상이 확인됩니다.** 검사 하나로는 놓칠 수 있지만, 묶으면 대부분 드러납니다.
+**C26:0-lysoPC 검사는 민감도가 99%를 넘습니다.** 2022년 국제 권고는 생화학 검사로 이 검사를 먼저 쓰고, **혈중 VLCFA가 정상으로 나온 경우에는 C26:0-lysoPC를 확인**하도록 적고 있습니다. 신생아 선별검사에서 쓰는 것과 같은 지표입니다. → [신생아 선별검사](/newborn-screening)
 
-**ABCD1 유전자 검사는 확진에 필요합니다.** VLCFA가 정상이라는 이유만으로 ALD가 아니라고 판단해서는 안 됩니다.
+**확진은 ABCD1 유전자 검사로 합니다.** VLCFA가 정상이라는 이유만으로 ALD가 아니라고 판단해서는 안 됩니다. 검사에서 나온 변이는 [ABCD1 변이 등록부](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1)에서 찾아보실 수 있습니다.
 
-검사에서 나온 변이는 [ABCD1 변이 등록부](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1)에서 찾아보실 수 있습니다.
+**다만 변이가 보고되는 것과, 그 변이가 병을 일으킨다는 것은 다른 이야기입니다.** 국제 권고는 의미가 불확실한 변이를 **생체지표가 올라가 있는 유증상 여성에서만** 병원성으로 볼 수 있다고 적고 있습니다. 여성에서는 **섬유아세포 검사가 이형접합 때문에 덜 유용합니다.**
 
-**다만 변이가 보고되는 것과, 그 변이가 병을 일으킨다는 것은 다른 이야기입니다.** VLCFA가 정상인데 의미가 불확실한 변이만 나온 경우에는, 세포에서 기능을 직접 확인하는 검사로 병원성을 판정합니다. 이 검사로 ALD가 배제되는 경우도 있습니다.
-
-> Schackmann MJ 외, *Pathogenicity of novel ABCD1 variants: The need for biochemical testing in the era of advanced genetics.* **Mol Genet Metab** 2016;118(2):123-7 · [DOI: 10.1016/j.ymgme.2016.03.009](https://doi.org/10.1016/j.ymgme.2016.03.009)
+> Engelen M 외, *International Recommendations for the Diagnosis and Management of Patients With Adrenoleukodystrophy: A Consensus-Based Approach.* **Neurology** 2022;99(21):940-951 · [DOI: 10.1212/WNL.0000000000201374](https://doi.org/10.1212/WNL.0000000000201374)
 
 ---
 
@@ -136,7 +134,7 @@ ABCD1은 X염색체에 있습니다. 여성은 X염색체가 두 개이므로, �
 - 형태는 **AMN(척수신경병증)입니다** — 보행, 강직, 감각, 배뇨, 배변
 - **대뇌형은 사실상 생기지 않습니다.** 정기 뇌 MRI 선별 대상이 아닙니다
 - 부신기능부전도 **드뭅니다**
-- **혈중 VLCFA 하나로는 15~20%를 놓칩니다.** 검사를 묶으면 대부분 드러나고, 확진은 유전자 검사로 합니다
+- **혈중 VLCFA는 여성에서 민감도가 85%**입니다. 정상으로 나오면 **C26:0-lysoPC**를 보고, 확진은 유전자 검사로 합니다
 - 진행은 느린 편이며, **증상 관리와 재활이 실질적인 도움이 됩니다**
 
 ---
