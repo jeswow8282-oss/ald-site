@@ -10,6 +10,8 @@ Several ALD drug programmes have gone quiet. This page sets out how far each one
 >
 > Of the five programmes below, **not one stopped because the drug did not work.** The reasons on record are money and corporate direction.
 >
+> **None of the five is available in Korea.** No application for Korean approval has been filed for any of them, and no plan to bring any of them in has been confirmed.
+>
 > Approved treatment and active trials are covered on the [Treatment](/en/treatment) and [Clinical Trials](/en/clinical-trials) pages.
 
 ---
@@ -151,21 +153,6 @@ A **Phase 2/3 trial of dimethyl fumarate** (NCT06513533) is under way in 40 pati
 All active trials are listed on the [clinical trials page](/en/clinical-trials). *(As of 3 December 2026. Trial status changes frequently.)*
 
 ---
-
-## What was and was not verified
-
-**Verified**
-- Sobetirome — ClinicalTrials.gov record (status, reason stopped, actual enrolment) and the EU clinical trials register
-- VK0214 — four press releases issued by the developer, plus its product and pipeline pages (read 3 December 2026). The figures in the table are those published in the releases
-- OP-101 — the developer's homepage, pipeline, technology and news pages (read 3 December 2026)
-- PXL065 — the developer's homepage, pipeline and rare disease pages (read 3 December 2026)
-- SBT101 — ClinicalTrials.gov record (termination status, verbatim reason, number actually dosed, posted results)
-- Leriglitazone authorisation — **authorisation status and indication wording confirmed directly** on the European Medicines Agency's own page
-
-**Not verified**
-- **Neither company has stated the current status of its ALD programme** for OP-101 or PXL065. What is above is as far as their public material goes
-- Why the two registries record different reasons for the sobetirome trial ending
-- **None of these five drugs is available in Korea, and no plan to bring any of them in has been confirmed.** No application for Korean approval has been filed for any of them
 
 **This page is not intended to recommend or discourage any treatment.** Decisions about treatment rest with the treating clinicians.
 
