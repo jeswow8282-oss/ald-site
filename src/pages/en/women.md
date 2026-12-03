@@ -37,6 +37,10 @@ It usually begins with:
 
 Onset is usually **in middle age or later, with slow progression** — later in onset and slower than AMN in men.
 
+**The proportion of women with symptoms rises sharply with age.** In a 2014 Dutch study of 46 women carrying an *ABCD1* variant, the frequency of symptomatic women was **18% below 40 years of age and 88% above 60**. In the same cohort, signs of myelopathy were present in 29 of 46 (63%) and peripheral neuropathy in 26 (57%). This was a single cross-sectional cohort of 46, so the point to take from it is **the association with age** rather than the exact figures.
+
+> Engelen M et al., *X-linked adrenoleukodystrophy in women: a cross-sectional cohort study.* **Brain** 2014;137(Pt 3):693-706 · [DOI: 10.1093/brain/awt361](https://doi.org/10.1093/brain/awt361)
+
 ### What does not occur — cerebral disease
 
 **Cerebral ALD essentially does not occur in women.**
@@ -70,11 +74,15 @@ One further finding is worth holding onto. **Women were considerably older at th
 
 ## 4. Diagnosis
 
-**Plasma very long chain fatty acids alone may not be enough.** VLCFA levels fall within the normal range in a meaningful proportion of affected women.
+**Plasma very long chain fatty acids alone may not be enough.** In **15–20% of women with ALD, plasma VLCFA levels are not elevated.**
 
 ***ABCD1* genetic testing is therefore required for confirmation.** A normal VLCFA result does not exclude ALD in a woman.
 
 A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
+
+**That a variant is reported and that the variant causes disease are, however, two different statements.** The distinction matters most for the 15–20% above: when VLCFA is normal and only a variant of uncertain significance is found, there is nothing left to confirm pathogenicity with. A 2016 Dutch study took two such women, each with a variant of uncertain significance, and generated clonal cell lines expressing only one of the two X chromosomes in order to measure function directly. **Both variants proved non-pathogenic, and the diagnosis of ALD was excluded.**
+
+> Schackmann MJ et al., *Pathogenicity of novel ABCD1 variants: The need for biochemical testing in the era of advanced genetics.* **Mol Genet Metab** 2016;118(2):123-7 · [DOI: 10.1016/j.ymgme.2016.03.009](https://doi.org/10.1016/j.ymgme.2016.03.009)
 
 ## 5. What can be done
 
@@ -116,6 +124,6 @@ Women with ALD are patients.
 
 *Based on the 2022 international consensus recommendations (*Neurology*) and published research. Sources are indicated in the text.*
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 3 December 2026*
 
 *This page provides general medical information and does not replace care for an individual patient.*
