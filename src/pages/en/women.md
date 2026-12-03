@@ -40,7 +40,7 @@ Onset is usually **in middle age or later, with slow progression** — later in 
 
 **The proportion of women with symptoms rises sharply with age** — **18% below 40, and 88% above 60.** Signs of myelopathy are present in 63% and peripheral neuropathy in 57%.
 
-**Faecal incontinence is more common than generally assumed** — around one in four (28%), and it can appear relatively early.
+**Faecal incontinence is more common than generally assumed** — around one in four (28%), and it can appear relatively early. **It is often not reported unprompted, because it is felt to be embarrassing, and so is less widely recognised than it should be.**
 
 > Engelen M et al., *X-linked adrenoleukodystrophy in women: a cross-sectional cohort study.* **Brain** 2014;137(Pt 3):693-706 · [DOI: 10.1093/brain/awt361](https://doi.org/10.1093/brain/awt361)
 
@@ -77,13 +77,15 @@ One further finding is worth holding onto. **Women were considerably older at th
 
 ## 4. Diagnosis
 
-**A plasma very long chain fatty acid test on its own may not be enough.** In women, the sensitivity of VLCFA analysis is **85%** — in roughly one woman in seven, the values come back normal.
+**For women, *ABCD1* genetic testing is the first-tier test.** The 2022 international recommendations have biochemical testing precede genetic testing in symptomatic men, but place **genetic testing first for asymptomatic men and all women.**
 
-**C26:0-lysoPC has a sensitivity above 99%.** The 2022 international recommendations put this test first for biochemical testing and state that **C26:0-lysoPC should be analysed where plasma VLCFA is normal.** It is the same marker used in newborn screening. → [Newborn screening](/en/newborn-screening)
+Biochemistry alone is not enough. In women, the sensitivity of **plasma very long chain fatty acid (VLCFA) analysis is 85%** — in roughly one woman in seven, the values come back normal. **A normal VLCFA result does not exclude ALD in a woman.**
 
-**Confirmation is by *ABCD1* genetic testing.** A normal VLCFA result does not exclude ALD in a woman. A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
+**C26:0-lysoPC has a sensitivity above 99%.** Among biochemical tests the recommendations put this one first, and state that **C26:0-lysoPC should be analysed where plasma VLCFA is normal.** It is the same marker used in newborn screening. → [Newborn screening](/en/newborn-screening)
 
-**That a variant is reported and that the variant causes disease are, however, two different statements.** The recommendations hold that a new variant is considered (likely) pathogenic only **in symptomatic women with elevated biomarkers.** In women, **fibroblast studies are less informative because of heterozygosity.**
+A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
+
+**That a variant is reported and that the variant causes disease are, however, two different statements.** The recommendations hold that a new variant is considered (likely) pathogenic only **in symptomatic women with elevated biomarkers.** The cell-based studies used to judge a variant's pathogenicity are **less conclusive in women, because two populations of cells are mixed together.**
 
 > Engelen M et al., *International Recommendations for the Diagnosis and Management of Patients With Adrenoleukodystrophy: A Consensus-Based Approach.* **Neurology** 2022;99(21):940-951 · [DOI: 10.1212/WNL.0000000000201374](https://doi.org/10.1212/WNL.0000000000201374)
 
@@ -114,6 +116,8 @@ This is not a matter of wording.
 
 **Being called a carrier removes you from clinical care and follow-up.** Symptoms get answered with "carriers don't have symptoms", and diagnosis is delayed accordingly.
 
+Having an explanation helps in itself. Most women with ALD were in fact **relieved to learn that their symptoms were related to ALD** — because they had been told that an X-linked disease does not cause symptoms in carriers.
+
 Women with ALD are patients.
 
 ## In summary
@@ -122,7 +126,7 @@ Women with ALD are patients.
 - The form is **AMN-like** — gait, spasticity, sensation, bladder, bowel
 - **Cerebral disease essentially does not occur.** Routine brain MRI surveillance does not apply
 - Adrenal insufficiency is **uncommon**
-- **Plasma VLCFA has 85% sensitivity in women.** Where it is normal, **C26:0-lysoPC** is the next test; confirmation is genetic
+- **Genetic testing is first tier for women.** Plasma VLCFA has 85% sensitivity; where it is normal, **C26:0-lysoPC** is the next test
 - Progression is slow, and **symptom management and rehabilitation genuinely help**
 
 ---
