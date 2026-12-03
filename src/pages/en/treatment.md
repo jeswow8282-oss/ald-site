@@ -14,6 +14,7 @@ Treatment in adrenoleukodystrophy **differs completely by phenotype.** It is wor
 - Beyond these, **there is no established drug.**
 - **Lorenzo's oil** has a limited role.
 - **Diet** is not a disease-modifying treatment but matters for growth and quality of life.
+- **Five drug programmes** were developed for ALD and then stopped. → [Drug programmes that stalled](/en/stalled-drugs)
 
 ---
 

@@ -45,12 +45,12 @@ const NAV_KO = [
       { href: '/stalled-drugs', label: '개발이 멈춘 치료제' },
     ] },
   { href: '/clinical-trials', label: '임상연구' },
-  { label: '자료', href: '/research', children: [
-      { href: '/research',     label: '국내 연구' },
-      { href: '/survey-2016',  label: '2016년 환우회 설문' },
-      { href: '/links',        label: '참조 사이트' },
+  { label: '개발자 연구현황', href: '/research', children: [
+      { href: '/research',    label: '수행한 연구' },
+      { href: '/survey-2016', label: '2016년 환우회 설문' },
     ] },
   { href: '/contact', label: '연락하기' },
+  { href: '/links', label: '참조 사이트' },
   { href: '/about', label: 'About Us' },
 ];
 const NAV_EN = [
@@ -69,12 +69,12 @@ const NAV_EN = [
       { href: '/stalled-drugs', label: 'Stalled Programmes' },
     ] },
   { href: '/clinical-trials', label: 'Clinical Trials' },
-  { label: 'Resources', href: '/research', children: [
-      { href: '/research',    label: 'Research in Korea' },
+  { label: 'Our Research', href: '/research', children: [
+      { href: '/research',    label: 'Studies and Publications' },
       { href: '/survey-2016', label: '2016 Patient Survey' },
-      { href: '/links',       label: 'References' },
     ] },
   { href: '/contact', label: 'Contact' },
+  { href: '/links', label: 'References' },
   { href: '/about', label: 'About Us' },
 ];
 const nav = isEN ? NAV_EN : NAV_KO;
