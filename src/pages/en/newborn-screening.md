@@ -157,6 +157,8 @@ Applied to 51 unique variants of uncertain significance (108 samples), **26 were
 
 The new element is **the middle band**. The traditional scheme divides variants into causes-disease and does-not, leaving nowhere to put a variant whose risk of childhood-onset disease is low but not zero. The authors are explicit about why they created it: **to reduce unnecessary MRI surveillance and the anxiety that comes with it.**
 
+**"Lower-risk" is not, however, "no risk."** One variant placed in the lower-risk band by this framework (c.1622A>G) is also among those found in boys who developed cerebral disease in the US newborn screening cohort described above. The authors state that the framework is **intended to complement standard variant classification rather than replace it**, and that it does not account for genetic and environmental modifiers that may affect whether disease develops.
+
 The paper is equally explicit that the cost of screening is not only the cost of the test. MRI under sedation every six months from ages two to twelve and annually thereafter, repeated gadolinium exposure, the self-blame mothers carry for having passed on the variant, and the effect on insurance eligibility all belong in the ledger as **harms the screening programme itself creates.**
 
 > These thresholds were derived in a single laboratory, and LPC(26:0) measurement varies between laboratories. The paper states plainly that the numbers cannot be transferred to another setting without harmonisation.
