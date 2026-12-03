@@ -85,7 +85,7 @@ A person does not belong to only one of them.
 
 **"Women are carriers"**
 
-They are not. A woman carrying an *ABCD1* variant is a patient. More than 80% develop spinal cord symptoms in adult life. The 2022 international consensus recommendations classify them as patients rather than carriers.
+They are not. A woman carrying an *ABCD1* variant is a patient. The proportion rises with age, reaching **88% above 60.** The 2022 international consensus recommendations classify them as patients rather than carriers.
 → [Women with ALD](/en/women)
 
 **"The genetic result tells you which form it will be"**
