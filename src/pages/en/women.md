@@ -16,7 +16,9 @@ But each cell **activates only one of its two X chromosomes and silences the oth
 
 The result is that **cells in which the faulty X is the active one are distributed throughout the body.** Those cells are in the same state as a male patient's. Damage accumulates over time.
 
-Because the choice is random, the proportion differs between individuals — **which is why the severity varies so widely among affected women.**
+Because the choice is random, the proportion differs between individuals. And severity does **vary widely among affected women.**
+
+**The two have not, however, been shown to be connected.** The 2014 study cited below also set out to determine whether the X-inactivation pattern of *ABCD1* was associated with symptomatic status, and **found no association.** Why severity differs so much between individuals remains unexplained.
 
 ## 2. What occurs, and what does not
 
@@ -32,12 +34,15 @@ It usually begins with:
 - **Spasticity**
 - **Sensory change** — numbness or tingling, typically starting in the feet
 - **Bladder symptoms** — urgency, frequency, incomplete emptying
+- **Bowel symptoms** — difficulty holding stool
 - **Pain**
 - Loss of balance
 
 Onset is usually **in middle age or later, with slow progression** — later in onset and slower than AMN in men.
 
 **The proportion of women with symptoms rises sharply with age.** In a 2014 Dutch study of 46 women carrying an *ABCD1* variant, the frequency of symptomatic women was **18% below 40 years of age and 88% above 60**. In the same cohort, signs of myelopathy were present in 29 of 46 (63%) and peripheral neuropathy in 26 (57%). This was a single cross-sectional cohort of 46, so the point to take from it is **the association with age** rather than the exact figures.
+
+The finding the authors singled out as **especially striking was faecal incontinence**, present in 13 of the 46 (28%). The study argued that ***ABCD1* analysis deserves a place in the diagnostic protocol for chronic non-compressive myelopathy**, noting early faecal incontinence in particular.
 
 > Engelen M et al., *X-linked adrenoleukodystrophy in women: a cross-sectional cohort study.* **Brain** 2014;137(Pt 3):693-706 · [DOI: 10.1093/brain/awt361](https://doi.org/10.1093/brain/awt361)
 
@@ -74,9 +79,11 @@ One further finding is worth holding onto. **Women were considerably older at th
 
 ## 4. Diagnosis
 
-**Plasma very long chain fatty acids alone may not be enough.** In **15–20% of women with ALD, plasma VLCFA levels are not elevated.**
+**A plasma very long chain fatty acid test on its own may not be enough.** In **15–20% of women with ALD, plasma VLCFA levels are not elevated.**
 
-***ABCD1* genetic testing is therefore required for confirmation.** A normal VLCFA result does not exclude ALD in a woman.
+This does not mean that **biochemistry is uninformative.** In the 2014 study above, combining three measures — plasma VLCFA, VLCFA in skin fibroblasts, and fatty acid beta-oxidation in fibroblasts — **identified an abnormality in 44 of 45 women (98%).** A single blood test may miss nearly one in five; taken together, the tests detect almost all.
+
+***ABCD1* genetic testing is required for confirmation.** A normal VLCFA result does not exclude ALD in a woman.
 
 A reported variant can be looked up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1).
 
@@ -113,11 +120,11 @@ Women with ALD are patients.
 
 ## In summary
 
-- Women **do develop symptoms.** A substantial proportion develop myelopathy with age
-- The form is **AMN-like** — gait, spasticity, sensation, bladder
+- Women **do develop symptoms.** The proportion rises with age, reaching **88% above 60**
+- The form is **AMN-like** — gait, spasticity, sensation, bladder, bowel
 - **Cerebral disease essentially does not occur.** Routine brain MRI surveillance does not apply
 - Adrenal insufficiency is **uncommon**
-- **VLCFA may be normal, so genetic testing is needed**
+- **Plasma VLCFA alone misses 15–20%.** Combined biochemistry detects almost all; confirmation is genetic
 - Progression is slow, and **symptom management and rehabilitation genuinely help**
 
 ---
