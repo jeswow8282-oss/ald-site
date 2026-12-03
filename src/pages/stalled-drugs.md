@@ -74,11 +74,13 @@ ALD 치료제를 개발하던 프로그램 몇 개가 조용해졌습니다. 이
 마지막 줄의 C26:0-LPC는 [신생아 선별검사](/newborn-screening)에서 쓰는 것과 같은 지표입니다.
 
 **다만 이 결과가 말해 주지 않는 것이 있습니다.**
-- 측정한 것은 **혈액의 지방산**입니다. **뇌나 척수액의 지방산은 측정하지 않았습니다.** ALD가 손상시키는 곳은 뇌와 척수이므로, 혈액 수치가 내려간 것이 그곳에서도 같은 일이 일어났다는 뜻은 아닙니다.
+- 측정한 것은 **혈액의 지방산**입니다. **뇌나 척수액의 지방산은 측정하지 않았습니다.** ALD가 손상시키는 곳은 뇌와 척수이므로, 혈액 수치가 내려간 것이 그곳에서도 같은 일이 일어났다는 뜻은 아닙니다. 개발사는 **동물실험에서는 중추신경 조직의 지방산도 낮아졌다**고 밝히고 있습니다. 그것은 동물 자료이고, **사람에서는 아직 측정된 적이 없습니다.**
 - 28일 시험이었고, **증상이 좋아졌는지를 보는 항목은 없었습니다.**
 - 회사 스스로 지방산 분석을 **"탐색적"**이라고 적었습니다.
 
 **어떻게 됐나.** 중단 발표는 없습니다. 그러나 2024년 10월 발표 이후 **2년 넘게 다음 단계가 공개되지 않았습니다.** 회사의 파이프라인에는 아직 ALD 프로그램이 남아 있지만 상태는 **"1b상에서 개념증명"**에 멈춰 있고, 회사가 3상을 진행 중인 것은 비만 치료제입니다.
+
+개발사 제품 페이지에는 **미국 FDA가 이 약을 ALD에 대해 희귀의약품으로 지정했다**고 적혀 있습니다. 반면 **2상이나 다음 시험에 관한 서술은 그 페이지 어디에도 없습니다.** 가장 최근 항목이 2024년 10월의 1b상 결과입니다.
 
 ---
 
@@ -154,7 +156,7 @@ ALD 치료제를 개발하던 프로그램 몇 개가 조용해졌습니다. 이
 
 **확인한 것**
 - 소베티롬 — ClinicalTrials.gov 공개 자료(상태·중단 사유·실제 등록 수)와 EU 임상시험 등록부
-- VK0214 — 개발사가 직접 낸 보도자료 네 건과 현재 파이프라인 페이지. 표의 수치는 보도자료에 실린 값입니다
+- VK0214 — 개발사가 직접 낸 보도자료 네 건, 제품 페이지, 현재 파이프라인 페이지(2026년 12월 3일 열람). 표의 수치는 보도자료에 실린 값입니다
 - OP-101 — 개발사 홈페이지·파이프라인·기술·소식 페이지(2026년 12월 3일 열람)
 - PXL065 — 개발사 홈페이지·파이프라인·희귀질환 페이지(2026년 12월 3일 열람)
 - SBT101 — ClinicalTrials.gov 공개 자료(종료 상태·중단 사유 원문·실제 투여 인원·공개된 결과)
@@ -176,6 +178,9 @@ ALD 치료제를 개발하던 프로그램 몇 개가 조용해졌습니다. 이
 - [EU 임상시험 등록부 2017-001684-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001684-21/GB)
 - [ClinicalTrials.gov NCT05394064](https://clinicaltrials.gov/study/NCT05394064) — SBT101(PROPEL) 1/2상
 - [ClinicalTrials.gov NCT06513533](https://clinicaltrials.gov/study/NCT06513533) — 디메틸푸마레이트 AMN 2/3상
+
+**개발사 제품 페이지**
+- [Viking Therapeutics VK0214](https://vikingtherapeutics.com/pipeline/vk0214/)
 
 **개발사 발표**
 - Viking Therapeutics — [임상 보류(2022-01)](https://ir.vikingtherapeutics.com/2022-01-24-Viking-Therapeutics-Announces-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [보류 해제(2022-07)](https://ir.vikingtherapeutics.com/2022-07-19-Viking-Therapeutics-Announces-FDA-Has-Lifted-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [1b상 결과(2024-10)](https://ir.vikingtherapeutics.com/2024-10-09-Viking-Therapeutics-Announces-Results-from-Phase-1b-Clinical-Trial-of-VK0214-in-Patients-with-X-ALD) · [파이프라인](https://vikingtherapeutics.com/pipeline/overview/)

@@ -74,11 +74,13 @@ The rationale rested on animal work reporting reduced very long chain fatty acid
 That last row, C26:0-LPC, is the same marker used in [newborn screening](/en/newborn-screening).
 
 **What these results do not show.**
-- What was measured was **fatty acids in blood**. **Brain and cerebrospinal fluid were not measured.** ALD damages the brain and spinal cord, so a fall in blood levels does not establish that the same thing happened there.
+- What was measured was **fatty acids in blood**. **Brain and cerebrospinal fluid were not measured.** ALD damages the brain and spinal cord, so a fall in blood levels does not establish that the same thing happened there. The developer states that **in animal studies fatty acids in central nervous system tissue also fell.** That is animal data; **in humans it has never been measured.**
 - It was a 28-day study with **no measures of whether symptoms improved.**
 - The company itself described the fatty acid analysis as **"exploratory"**.
 
 **What happened.** There has been no announcement of discontinuation. But **more than two years after the October 2024 results, no next step has been made public.** The company's pipeline still lists the ALD programme, with its status given as proof of concept at Phase 1b; the programmes it has in Phase 3 are for obesity.
+
+The developer's product page states that **the FDA has granted the drug orphan drug designation for X-ALD.** It contains **no section on a Phase 2 or any planned trial** — the most recent entry is the Phase 1b result of October 2024.
 
 ---
 
@@ -154,7 +156,7 @@ All active trials are listed on the [clinical trials page](/en/clinical-trials).
 
 **Verified**
 - Sobetirome — ClinicalTrials.gov record (status, reason stopped, actual enrolment) and the EU clinical trials register
-- VK0214 — four press releases issued by the developer, and its current pipeline page. The figures in the table are those published in the releases
+- VK0214 — four press releases issued by the developer, plus its product and pipeline pages (read 3 December 2026). The figures in the table are those published in the releases
 - OP-101 — the developer's homepage, pipeline, technology and news pages (read 3 December 2026)
 - PXL065 — the developer's homepage, pipeline and rare disease pages (read 3 December 2026)
 - SBT101 — ClinicalTrials.gov record (termination status, verbatim reason, number actually dosed, posted results)
@@ -176,6 +178,9 @@ All active trials are listed on the [clinical trials page](/en/clinical-trials).
 - [EU Clinical Trials Register 2017-001684-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2017-001684-21/GB)
 - [ClinicalTrials.gov NCT05394064](https://clinicaltrials.gov/study/NCT05394064) — SBT101 (PROPEL) Phase 1/2
 - [ClinicalTrials.gov NCT06513533](https://clinicaltrials.gov/study/NCT06513533) — dimethyl fumarate in AMN, Phase 2/3
+
+**Developer product pages**
+- [Viking Therapeutics VK0214](https://vikingtherapeutics.com/pipeline/vk0214/)
 
 **Company announcements**
 - Viking Therapeutics — [clinical hold (Jan 2022)](https://ir.vikingtherapeutics.com/2022-01-24-Viking-Therapeutics-Announces-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [hold lifted (Jul 2022)](https://ir.vikingtherapeutics.com/2022-07-19-Viking-Therapeutics-Announces-FDA-Has-Lifted-Clinical-Hold-on-Phase-1b-Trial-of-VK0214-in-Patients-with-X-ALD) · [Phase 1b results (Oct 2024)](https://ir.vikingtherapeutics.com/2024-10-09-Viking-Therapeutics-Announces-Results-from-Phase-1b-Clinical-Trial-of-VK0214-in-Patients-with-X-ALD) · [pipeline](https://vikingtherapeutics.com/pipeline/overview/)
