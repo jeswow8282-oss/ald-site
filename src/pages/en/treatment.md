@@ -21,9 +21,9 @@ Treatment in adrenoleukodystrophy **differs completely by phenotype.** It is wor
 
 | Phenotype | Core treatment | What matters most now |
 |---|---|---|
-| **Cerebral ALD** | Early haematopoietic stem cell transplantation | Timing. Catching it early on MRI surveillance |
-| **Adrenomyeloneuropathy** | No established drug. Symptom management and rehabilitation | Slow progression. Watching for cerebral conversion |
-| **Adrenal insufficiency** | Hormone replacement | Missing it is dangerous. Regular testing |
+| **[Cerebral ALD](/en/cerebral-ald)** | Early haematopoietic stem cell transplantation | Timing. Catching it early on MRI surveillance |
+| **[Adrenomyeloneuropathy](/en/amn#treatment-and-care)** | No established drug. Symptom management and rehabilitation | Slow progression. Watching for cerebral conversion |
+| **[Adrenal insufficiency](/en/adrenal-insufficiency#4-treatment)** | Hormone replacement | Missing it is dangerous. Regular testing |
 
 One person may have more than one. Adrenal insufficiency commonly accompanies AMN, and AMN can convert to cerebral disease.
 

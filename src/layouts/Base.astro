@@ -40,18 +40,17 @@ const NAV_KO = [
     ] },
   { href: '/newborn-screening', label: '신생아 선별검사' },
   { label: '치료', href: '/treatment', children: [
-      { href: '/treatment',                 label: '대뇌형 치료' },
-      { href: '/amn#치료와-관리',             label: 'AMN 치료와 관리' },
-      { href: '/adrenal-insufficiency#치료',  label: '부신기능부전 관리' },
+      { href: '/treatment',     label: '치료 현황' },
+      { href: '/diet',          label: '식사요법' },
+      { href: '/stalled-drugs', label: '개발이 멈춘 치료제' },
     ] },
-  { href: '/diet', label: '식사요법' },
-  { href: '/research', label: '연구' },
-  { label: '임상연구', href: '/clinical-trials', children: [
-      { href: '/clinical-trials', label: '진행 중인 임상연구' },
-      { href: '/stalled-drugs',   label: '개발이 멈춘 치료제' },
+  { href: '/clinical-trials', label: '임상연구' },
+  { label: '자료', href: '/research', children: [
+      { href: '/research',     label: '국내 연구' },
+      { href: '/survey-2016',  label: '2016년 환우회 설문' },
+      { href: '/links',        label: '참조 사이트' },
     ] },
   { href: '/contact', label: '연락하기' },
-  { href: '/links', label: '참조 사이트' },
   { href: '/about', label: 'About Us' },
 ];
 const NAV_EN = [
@@ -65,18 +64,17 @@ const NAV_EN = [
     ] },
   { href: '/newborn-screening', label: 'Newborn Screening' },
   { label: 'Treatment', href: '/treatment', children: [
-      { href: '/treatment',                     label: 'Cerebral ALD Treatment' },
-      { href: '/amn#treatment-and-care',        label: 'AMN Care' },
-      { href: '/adrenal-insufficiency#treatment', label: 'Adrenal Management' },
+      { href: '/treatment',     label: 'Current Treatment' },
+      { href: '/diet',          label: 'Diet' },
+      { href: '/stalled-drugs', label: 'Stalled Programmes' },
     ] },
-  { href: '/diet', label: 'Diet' },
-  { href: '/research', label: 'Research' },
-  { label: 'Clinical Trials', href: '/clinical-trials', children: [
-      { href: '/clinical-trials', label: 'Active Trials' },
-      { href: '/stalled-drugs',   label: 'Stalled Programmes' },
+  { href: '/clinical-trials', label: 'Clinical Trials' },
+  { label: 'Resources', href: '/research', children: [
+      { href: '/research',    label: 'Research in Korea' },
+      { href: '/survey-2016', label: '2016 Patient Survey' },
+      { href: '/links',       label: 'References' },
     ] },
   { href: '/contact', label: 'Contact' },
-  { href: '/links', label: 'References' },
   { href: '/about', label: 'About Us' },
 ];
 const nav = isEN ? NAV_EN : NAV_KO;
