@@ -1,4 +1,5 @@
 ---
+import HolidayCard from '../components/HolidayCard.astro';
 // ── 검색 노출 스위치 ─────────────────────────────────────────────
 // true  = 검색엔진에 노출하지 않음
 // false = 정식 공개 (현재). public/robots.txt 와 함께 관리합니다.
@@ -595,5 +596,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://example.org
       setTimeout(function () { if (revealed === 0) document.documentElement.classList.remove('js'); }, 2500);
     })();
   </script>
+
+  <HolidayCard isEN={isEN} />
 </body>
 </html>
