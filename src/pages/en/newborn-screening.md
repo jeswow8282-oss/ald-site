@@ -52,7 +52,7 @@ The second tier exists to reduce false positives. A first-tier flag does not mea
 
 **Japan and Italy** — pilot programmes are running.
 
-**Korea** — ALD screening **is performed**, inside the national newborn screening benefit. See below.
+**Korea** — there is no programme that names the disease, but **ALD is in fact being screened for** in laboratory panels. See below.
 
 ## 4. Korea — screening happens, but not as a named programme
 
@@ -68,7 +68,7 @@ Under the Ministry of Health and Welfare's *2026 Maternal and Child Health Progr
 - **October 2018** — the **expanded panel of about 50 conditions**, including those 6, brought under national health insurance
 - **2024** — income eligibility criteria abolished; screening supported regardless of household income
 
-Testing is performed within 28 days of birth, with one covered test for a well newborn. Confirmatory testing is also subsidised when screening is abnormal.
+Testing is performed within 28 days of birth, with one covered test per newborn. **A second test is covered for a preterm or low-birth-weight infant at the physician's discretion.** Confirmatory testing is also subsidised when screening is abnormal.
 
 ### What the panel actually contains
 
@@ -83,23 +83,34 @@ Testing is performed within 28 days of birth, with one covered test for a well n
 
 **Adrenoleukodystrophy appears nowhere in this list.** Yet **ALD screening is in fact being performed in Korea.** The list of conditions published in the programme guide and the analytes actually measured are not the same thing.
 
-### Why the list and the test differ
+### What the list is, and what the regulation says
 
-**The health insurance benefit is defined by the test performed, not by a closed list of diseases.** The benefit codes are D5190, D5191 and D5192. In October 2018 the 6 government-supported conditions and the previously uncovered tandem mass panel were brought together under the benefit; in January 2024 six lysosomal storage disorders were integrated. **The regulation does not fix disease names.** Which analytes are measured, and how many, is determined by the laboratory performing the test.
+**It matters what this list actually is.** In a written reply of December 2026, the Ministry of Health and Welfare stated that the list of conditions in the *2026 Maternal and Child Health Programme Guide* is **the list of conditions eligible for special dietary formula or medical cost support** — not a list defining which analytes are tested. **Absence from the list therefore does not mean the test is not done.**
 
-**Korean laboratory first-tier screening panels include X-linked adrenoleukodystrophy.** C26:0-LPC and the C26/C22 ratio are measured, and a result above the cut-off leads to a repeat sample and confirmatory testing. Because this sits inside the benefit, **there is no separate cost to the family.**
+**The health insurance benefit is defined by the test performed, not by a closed list of diseases.** The relevant item is **Nu-519, congenital metabolic disorder testing (screening)**, in the *Schedule of Covered and Non-Covered Procedures and Relative Value Scores*; the benefit criteria are set by **Ministry of Health and Welfare Notice 2025-133** (in force 1 August 2025). Claims are itemised as Nu-519-1 (D5190), Nu-519-2 (D5191) or Nu-519-3 (D5192) according to the composition of the test.
+
+The Ministry's reply enumerated what Nu-519 measures:
+
+> amino acids, organic acids, fatty acids, galactose, thyroid and gonadal hormones, and lysosomal storage disease enzyme activity assays (GALC, GBA, GLA, GAA, IDUA, ASM)
+
+**C26:0-LPC does not appear in that enumeration.** ALD is a peroxisomal disorder and C26:0-LPC measurement is not an enzyme activity assay, so it falls under none of the categories listed. The "fatty acids" entry refers to fatty acid oxidation disorders read from acylcarnitines.
+
+**Korean laboratory first-tier screening panels nonetheless include X-linked adrenoleukodystrophy.** C26:0-LPC and the C26/C22 ratio are measured, and a result above the cut-off leads to a repeat sample and confirmatory testing. **No separate cost was charged to the family.**
+
+**The Ministry's reply did not explain how these two things coexist.** If ALD is absent from the composition set out in the benefit regulation, yet is measured in laboratory panels at no charge, the reply does not say on what basis. The same enquiry asked **whether the composition of the panel may differ between laboratories; that question went unanswered.**
 
 The measurement itself is a separate one. Amino acids and acylcarnitines are read by tandem mass spectrometry, whereas **C26:0-LPC requires liquid chromatography–tandem mass spectrometry.** It can be run on the same dried blood spot.
 
 | | |
 |---|---|
-| Conditions listed in the national programme guide | ALD **absent** |
+| Conditions listed in the programme guide (support eligibility) | ALD **absent** |
+| Test composition enumerated in the benefit regulation | ALD **absent** |
 | Analytes in the laboratory's screening panel | ALD **included** |
-| Cost to the family | **None** (covered) |
+| Cost to the family | **None** — though on what basis is not established |
 
-International reviews of ALD newborn screening list the United States, Taiwan and the Netherlands as screening, with pilots in Japan and Italy — **and do not include Korea.** Because the screening sits inside a covered test rather than a programme that names the disease, it appears not to have been counted in those tallies.
+International reviews of ALD newborn screening list the United States, Taiwan and the Netherlands as screening, with pilots in Japan and Italy — **and do not include Korea.** Because the screening happens within laboratory panels rather than a programme that names the disease, it appears not to have been counted in those tallies.
 
-> Whether every Korean laboratory uses the same panel is being confirmed, and this page will be updated when it is.
+> **Whether every Korean laboratory uses the same panel has not been established.** The Ministry of Health and Welfare was asked in writing (petition 1AA-2611-1049268, filed 26 November 2026); the reply of 24 December 2026 did not address this point. This page will be updated when it is established.
 
 ### Two things that are easy to confuse
 
@@ -173,13 +184,13 @@ Girls carrying an *ABCD1* variant are at essentially no risk of cerebral disease
 - ALD is a rare disease in which **the timing of detection determines the outcome**
 - The method is established, and **adds no burden to the infant**
 - The United States, Taiwan and the Netherlands screen as national programmes; Japan and Italy are piloting
-- **ALD screening is performed in Korea as well.** There is no programme that names the disease, but C26:0-LPC is measured inside the covered newborn screening test, **at no separate cost to the family**
+- **ALD is in fact being screened for in Korea as well.** There is no programme that names the disease, and ALD is absent from the test composition set out in the benefit regulation, but **C26:0-LPC is measured in laboratory screening panels and no separate cost was charged to the family.** Whether every laboratory does so has not been established
 - Introduction has to be designed **together with the surveillance that follows it**
 
 ---
 
-*Based on the 2022 international consensus recommendations (*Neurology*), the Korean Ministry of Health and Welfare's 2026 Maternal and Child Health Programme Guide, the health insurance benefit codes (D5190, D5191, D5192), and published research. Sources are indicated in the text.*
+*Based on the 2022 international consensus recommendations (*Neurology*), the Korean Ministry of Health and Welfare's 2026 Maternal and Child Health Programme Guide, the health insurance benefit criteria (Nu-519, MOHW Notice 2025-133), the Ministry's written reply of 24 December 2026 (petition 1AA-2611-1049268), and published research. Sources are indicated in the text.*
 
-*Last reviewed: 26 November 2026*
+*Last reviewed: 25 December 2026*
 
 *This page provides general medical information and does not replace care for an individual patient.*
