@@ -60,6 +60,21 @@ import Base from '../layouts/Base.astro';
     </div>
 
     <div id="list" class="list"><p class="muted">불러오는 중…</p></div>
+
+    <!-- 보낸 메일 사본 -->
+    <div id="mailbox" class="notice mailbox" hidden>
+      <p><strong>보낸 메일 사본</strong>
+        <span id="mailStat" class="muted"></span></p>
+      <p class="mnote">알림 메일과 답변 메일은 발송을 위해 사본으로 한 번 저장됩니다.
+        사본에는 보내신 분의 호칭·연락처와 문의 내용이 들어 있습니다.
+        <strong>30일이 지난 사본은 자동으로 지워집니다.</strong>
+        아래 단추로 지금 지우실 수도 있습니다. 내용은 화면에 펼치지 않습니다.</p>
+      <div class="iact">
+        <button id="mailPurgeOld" class="ghost">30일 지난 사본 지우기</button>
+        <button id="mailPurgeAll" class="danger">사본 전부 지우기</button>
+      </div>
+      <p id="mailMsg" class="vmsg"></p>
+    </div>
   </section>
 </Base>
 
@@ -180,6 +195,15 @@ import Base from '../layouts/Base.astro';
   .rbox textarea:focus { outline: 2px solid #1e3d38; outline-offset: -1px; }
   .rmsg { margin: .5rem 0 0; font-size: .88rem; color: #6b7580; min-height: 1.2em; }
   .rmsg.err { color: #9a3412; }
+
+  /* 형식이 달라 펼치지 못한 문의 */
+  .item.broken { border-left: 3px solid #b45309; }
+
+  /* 보낸 메일 사본 */
+  .mailbox { display: block; margin-top: 2.5rem; }
+  .mailbox .mnote { font-size: .9rem; color: #5b6570; margin: .4rem 0 .9rem; }
+  .mailbox .iact { margin: 0; }
+  .mailbox button[disabled] { opacity: .45; cursor: default; }
 </style>
 
 <script>
@@ -190,8 +214,8 @@ import Base from '../layouts/Base.astro';
     onAuthStateChanged,
   } from 'firebase/auth';
   import {
-    collection, query, orderBy, getDocs, doc, getDoc, updateDoc, deleteDoc,
-    addDoc, serverTimestamp,
+    collection, query, orderBy, getDocs, getCountFromServer, limit, startAfter,
+    doc, getDoc, updateDoc, deleteDoc, addDoc, serverTimestamp,
   } from 'firebase/firestore';
 
   const $ = <T extends Element>(s: string) => document.querySelector<T>(s)!;
@@ -225,12 +249,17 @@ import Base from '../layouts/Base.astro';
   let shownRows: any[] = [];
 
   // 예전 문의는 contact 한 칸만 있고, 새 문의는 email/phone/prefer 로 나뉜다.
+  //
+  // 저장된 값이 반드시 문자열이라고 믿지 않는다. 규칙을 고치기 전에 들어온
+  // 문의에는 phone 에 숫자가 들어 있을 수 있고, 그러면 .replace() 에서
+  // 멈춰 목록 전체가 그려지지 않는다. 여기서 문자열로 맞춰 둔다.
+  const str = (v: any): string => (typeof v === 'string' ? v : v == null ? '' : String(v));
   const mailOf = (r: any): string => {
-    const v = r.email || (/^[^@\s]+@[^@\s]+$/.test(r.contact || '') ? r.contact : '');
+    const v = str(r.email) || (/^[^@\s]+@[^@\s]+$/.test(str(r.contact)) ? str(r.contact) : '');
     return /^[^@\s]+@[^@\s]+$/.test(v) ? v : '';
   };
   const telOf = (r: any): string =>
-    r.phone || (!mailOf(r) && r.contact ? r.contact : '');
+    str(r.phone) || (!mailOf(r) && str(r.contact) ? str(r.contact) : '');
 
   function contactLine(r: any) {
     const m = mailOf(r), tel = telOf(r);
@@ -257,7 +286,34 @@ import Base from '../layouts/Base.astro';
 
     if (!shown.length) { listEl.innerHTML = '<p class="muted">해당하는 문의가 없습니다.</p>'; return; }
 
-    listEl.innerHTML = shown.map((r, i) => `
+    listEl.innerHTML = shown.map((r, i) => {
+      try { return card(r, i); } catch (e) {
+        // 문의 한 건을 그리다 멈춰도 나머지는 보여야 한다. 예전에는 여기서
+        // 난 오류가 load() 의 catch 까지 올라가, 문의함 전체가 "불러오지
+        // 못했습니다 · 관리자로 등록된 계정인지 확인하십시오" 로 바뀌었다.
+        // 계정 문제가 아닌데 계정을 의심하게 만드는 안내였다.
+        console.error('문의를 그리지 못했습니다', r?.id, e);
+        return `
+      <article class="item broken" data-idx="${i}">
+        <div class="ihead">
+          <span class="tag other">확인 필요</span>
+          <span class="iname">${esc(r?.name)}</span>
+          <span class="idate">${fmt(r?.createdAt)}</span>
+        </div>
+        <p class="icontact"><span class="muted">저장된 형식이 달라 이 문의는 화면에 펼치지 못했습니다.
+          내용은 Firebase 콘솔에서 확인하실 수 있습니다.</span></p>
+        <div class="imsg">${esc(r?.message)}</div>
+        <div class="rbox">
+          <div class="iact"><button data-act="delete" class="danger">삭제</button></div>
+          <p class="rmsg" role="status"></p>
+        </div>
+      </article>`;
+      }
+    }).join('');
+  }
+
+  function card(r: any, i: number) {
+    return `
       <article class="item ${r.status === 'done' ? 'done' : ''}" data-idx="${i}">
         <div class="ihead">
           <span class="tag ${(TYPES[r.type] || { cls: 'other' }).cls}">${
@@ -286,7 +342,7 @@ import Base from '../layouts/Base.astro';
           </div>
           <p class="rmsg" role="status"></p>
         </div>
-      </article>`).join('');
+      </article>`;
   }
 
   async function load() {
@@ -301,6 +357,84 @@ import Base from '../layouts/Base.astro';
         '<p class="result err">문의를 불러오지 못했습니다. ' +
         '관리자로 등록된 계정인지, 그리고 이메일 인증을 마쳤는지 확인해 주십시오.</p>';
     }
+    loadMailCount();
+  }
+
+  // ── 보낸 메일 사본 ──────────────────────────────────────────────────
+  // 건수만 센다. 내용은 읽지도, 화면에 펼치지도 않는다.
+  const mailBox = $('#mailbox') as HTMLElement;
+  const mailMsg = $('#mailMsg') as HTMLElement;
+  const DAY = 24 * 60 * 60 * 1000;
+
+  const mailSay = (s: string, err = false) => {
+    mailMsg.textContent = s;
+    mailMsg.className = 'vmsg' + (err ? ' err' : '');
+  };
+
+  async function loadMailCount() {
+    try {
+      const c = await getCountFromServer(collection(db, 'mail'));
+      const n = c.data().count;
+      mailBox.hidden = false;
+      $('#mailStat').textContent = n ? `${n}건 보관 중` : '보관 중인 사본이 없습니다';
+      (($('#mailPurgeOld') as HTMLButtonElement).disabled = !n);
+      (($('#mailPurgeAll') as HTMLButtonElement).disabled = !n);
+    } catch (e) {
+      // 규칙이 아직 반영되지 않았을 수 있다. 문의함을 막지는 않는다.
+      console.warn('메일 사본 건수를 세지 못했습니다', e);
+      mailBox.hidden = true;
+    }
+  }
+
+  // olderThanDays 가 null 이면 전부.
+  //
+  // 문서 ID 순서로 쪽을 넘기며 훑는다. 순서 없이 limit 만 걸면 늘 같은
+  // 앞쪽 몇 백 건만 보게 되어, 그 안에 기한 지난 것이 없으면 뒤에 남아 있는
+  // 오래된 사본을 영영 못 지운다.
+  async function purgeMail(olderThanDays: number | null) {
+    const cutoff = olderThanDays === null ? null : Date.now() - olderThanDays * DAY;
+    const PAGE = 200;
+    let removed = 0, kept = 0, after: any = null;
+    for (;;) {
+      const parts: any[] = [orderBy('__name__'), limit(PAGE)];
+      if (after) parts.push(startAfter(after));
+      const snap = await getDocs(query(collection(db, 'mail'), ...parts));
+      if (snap.empty) break;
+      after = snap.docs[snap.docs.length - 1];
+      for (const d of snap.docs) {
+        if (cutoff !== null) {
+          const m: any = d.data();
+          // createdAt 이 없는 예전 사본은 발송 시각(delivery.endTime)으로 본다.
+          // 둘 다 없으면 그 시절 사본이므로 지운다.
+          const t = m?.createdAt?.toDate?.() ?? m?.delivery?.endTime?.toDate?.() ?? null;
+          if (t && t.getTime() > cutoff) { kept++; continue; }
+        }
+        await deleteDoc(doc(db, 'mail', d.id));
+        removed++;
+        mailSay(`지우는 중… ${removed}건`);
+      }
+      if (snap.size < PAGE) break;
+    }
+    return { removed, kept };
+  }
+
+  for (const [sel, days, ask] of [
+    ['#mailPurgeOld', 30, '30일이 지난 메일 사본을 지웁니다. 되돌릴 수 없습니다. 계속할까요?'],
+    ['#mailPurgeAll', null, '보관 중인 메일 사본을 모두 지웁니다. 되돌릴 수 없습니다. 계속할까요?'],
+  ] as [string, number | null, string][]) {
+    $(sel).addEventListener('click', async () => {
+      if (!confirm(ask)) return;
+      const btns = [$('#mailPurgeOld'), $('#mailPurgeAll')] as HTMLButtonElement[];
+      btns.forEach((b) => (b.disabled = true));
+      try {
+        const { removed, kept } = await purgeMail(days);
+        mailSay(`${removed}건을 지웠습니다.` + (kept ? ` (기한 안쪽 ${kept}건은 남겼습니다)` : ''));
+      } catch (e) {
+        console.error(e);
+        mailSay('사본을 지우지 못했습니다. 잠시 뒤 다시 시도해 주십시오.', true);
+      }
+      loadMailCount();
+    });
   }
 
   document.querySelectorAll<HTMLButtonElement>('.fbtn').forEach((b) => {
@@ -378,6 +512,8 @@ ${row.message}
 ` +
                 `이 답변은 일반적인 정보 제공이며 진료를 대신하지 않습니다.`,
             },
+            // 사본을 기한이 지나면 지울 수 있게 시각을 남긴다.
+            createdAt: serverTimestamp(),
           });
         }
 

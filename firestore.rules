@@ -79,6 +79,24 @@ service cloud.firestore {
           && request.resource.data.contact.size() > 0
           && request.resource.data.contact.size() <= 200;
       }
+      // 두 형식에 공통으로 거는 자물쇠.
+      //
+      // legacyShape() 는 contact 만 본다. 그래서 예전 형식으로 보내면서
+      // phone 에 숫자나 객체를 같이 넣는 길이 열려 있었다(키 자체는
+      // hasOnly 에 들어 있으니 통과한다). 관리자 화면은 phone 이 문자열인
+      // 줄 알고 .replace() 를 부르기 때문에, 그런 문의 한 건이 들어오면
+      // 목록 전체가 그려지지 않는다.
+      // 어느 형식이든 선택 항목은 여기서 타입·길이를 확인한다.
+      function optionalFieldsSane() {
+        return (!('email' in request.resource.data.keys())
+                || (request.resource.data.email is string
+                    && request.resource.data.email.size() <= 200))
+          && (!('phone' in request.resource.data.keys())
+                || (request.resource.data.phone is string
+                    && request.resource.data.phone.size() <= 30))
+          && (!('prefer' in request.resource.data.keys())
+                || request.resource.data.prefer in ['email', 'phone']);
+      }
 
       allow create: if signedIn()
         // 문서 ID 는 SDK 가 자동 생성한 영숫자 20자만 허용한다.
@@ -94,6 +112,7 @@ service cloud.firestore {
         && request.resource.data.name.size() > 0
         && request.resource.data.name.size() <= 100
         && (newShape() || legacyShape())
+        && optionalFieldsSane()
         && request.resource.data.message is string
         && request.resource.data.message.size() > 0
         && request.resource.data.message.size() <= 5000
@@ -121,19 +140,28 @@ service cloud.firestore {
     }
 
     // ── 답변 메일 발송 큐 ───────────────────────────────────────────────
-    // Firebase 'Trigger Email' 확장이 이 컬렉션을 보고 메일을 보낸다.
-    // 확장은 서버 권한으로 돌기 때문에 이 규칙의 영향을 받지 않는다.
-    // 클라이언트 쪽에서는 관리자만 넣을 수 있고, 아무도 읽지 못한다.
+    // functions/sendmail.js 가 이 컬렉션을 보고 메일을 보낸다.
+    // 함수는 서버 권한으로 돌기 때문에 이 규칙의 영향을 받지 않는다.
+    //
+    // 이 문서에는 보내는 사람의 호칭·주소와 문의 내용이 그대로 들어 있다.
+    // 사이트(contact)에는 "요청하시면 삭제해 드리며", "답변이 끝난 문의는
+    // 정기적으로 삭제합니다" 라고 적어 두었는데, 예전에는 read·delete 가
+    // 모두 false 라 문의를 지워도 이 사본은 남았고 관리자도 손댈 수 없었다.
+    // 적어 둔 대로 지울 수 있게 관리자에게 읽기·삭제를 연다.
+    // (update 는 계속 막는다 — 보낸 기록을 고칠 일은 없다.)
     match /mail/{id} {
       allow create: if isAdmin()
-        && request.resource.data.keys().hasOnly(['to', 'message'])
+        && request.resource.data.keys().hasOnly(['to', 'message', 'createdAt'])
         && request.resource.data.to is list
         && request.resource.data.to.size() == 1
         && request.resource.data.message.subject is string
         && request.resource.data.message.subject.size() <= 200
         && request.resource.data.message.text is string
-        && request.resource.data.message.text.size() <= 20000;
-      allow read, update, delete: if false;
+        && request.resource.data.message.text.size() <= 20000
+        && (!('createdAt' in request.resource.data.keys())
+            || isServerTime(request.resource.data.createdAt));
+      allow read, delete: if isAdmin();
+      allow update: if false;
     }
 
     // ── 관리자 목록 ─────────────────────────────────────────────────────

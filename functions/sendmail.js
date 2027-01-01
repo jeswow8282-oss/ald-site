@@ -111,6 +111,7 @@ export const monthlyMailHeartbeat = onSchedule(
 
     await db.collection('mail').add({
       to: [to[0]],   // 점검이므로 한 명에게만
+      createdAt: FieldValue.serverTimestamp(),
       message: {
         subject: '[kalds.org] 월간 메일 점검',
         text:
@@ -123,5 +124,59 @@ export const monthlyMailHeartbeat = onSchedule(
       },
     });
     logger.info('월간 점검 메일을 큐에 넣었습니다');
+  },
+);
+
+/**
+ * 보낸 메일 사본을 30일 뒤에 지운다.
+ *
+ * 이 컬렉션의 문서에는 문의하신 분의 호칭·연락처와 문의 내용이 그대로
+ * 들어 있다(알림 메일은 앞 600자, 답변 메일은 전문을 인용한다).
+ * 사이트에는 "요청하시면 삭제해 드리며", "답변이 끝난 문의는 정기적으로
+ * 삭제합니다" 라고 적어 두었는데, 사본은 지워지지 않고 계속 쌓였다.
+ * 적어 둔 대로 맞춘다.
+ *
+ * 30일을 둔 이유 — 발송 실패(delivery.state === 'ERROR')를 나중에라도
+ * 알아볼 수 있는 기간은 남겨 둔다. 답변을 보냈다는 기록 자체는
+ * submissions 의 notified 필드에 남으므로 사본이 없어도 잃지 않는다.
+ */
+export const purgeOldMail = onSchedule(
+  { schedule: '30 4 * * *', timeZone: 'Asia/Seoul', region: REGION },
+  async () => {
+    const db = getFirestore();
+    const cutoff = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000);
+
+    // 문서 ID 순서로 전부 훑는다.
+    //
+    // createdAt 으로 거르지 않고 전부 보는 이유 — 이 기능을 넣기 전에
+    // 쌓인 사본에는 createdAt 이 아예 없다. where('createdAt','<',...) 는
+    // 그 문서들을 한 건도 집지 못해, 정작 가장 오래된 것이 영영 남는다.
+    // 날짜는 createdAt → delivery.endTime 순으로 보고, 둘 다 없으면
+    // 그 시절 사본이므로 지운다.
+    const PAGE = 300;
+    let removed = 0, scanned = 0, after = null;
+    for (;;) {
+      let q = db.collection('mail').orderBy('__name__').limit(PAGE);
+      if (after) q = q.startAfter(after);
+      const snap = await q.get();
+      if (snap.empty) break;
+      scanned += snap.size;
+      after = snap.docs[snap.docs.length - 1];
+
+      const old = snap.docs.filter((d) => {
+        const m = d.data() || {};
+        const t = m.createdAt?.toDate?.() ?? m.delivery?.endTime?.toDate?.() ?? null;
+        return t === null || t < cutoff;
+      });
+      if (old.length) {
+        const batch = db.batch();
+        old.forEach((d) => batch.delete(d.ref));
+        await batch.commit();
+        removed += old.length;
+      }
+      if (snap.size < PAGE) break;
+    }
+
+    logger.info(`메일 사본 점검: ${scanned}건 확인, ${removed}건 삭제 (기준 30일)`);
   },
 );
