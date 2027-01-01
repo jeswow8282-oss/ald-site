@@ -48,9 +48,9 @@ So it is not possible to look at a genetic test result and say that a child will
 
 **Plasma total C26:0 does not predict it either.** In a 2026 German cohort of 364 adult patients, mean plasma C26:0 in untreated patients bore no relation to the age at which symptoms began (men ρ = 0.013, women ρ = −0.179; neither statistically significant). Patients in the highest range did show a tendency to progress somewhat faster, but the effect was small and the variation between individuals large, and the authors concluded that **VLCFA levels are of limited prognostic use for an individual patient.**
 
-**The picture differs by what is measured.** More recent work on age-adjusted **C26:0-LPC** rather than total C26:0 has reported a correlation between levels and severity in large cohorts, and there is ongoing work on using it to stratify risk at newborn screening. But **stratifying the risk of a group is not the same as predicting the course of one person.** No test is yet established as telling an individual what lies ahead.
+**Across groups, the picture is somewhat different.** In a 2024 study that classified 157 patients by age and symptoms, higher plasma C26:0-LPC and higher total C26:0 were both associated with cerebral disease, adrenal insufficiency and severe spinal cord disease, and the differences were clearer for C26:0-LPC. There is also ongoing work on using it to stratify risk at newborn screening. But **stratifying the risk of a group is not the same as predicting the course of one person.** No test is yet established as telling an individual what lies ahead.
 
-Cruel as it sounds, this has a practical consequence. **It is precisely why periodic brain MRI surveillance is necessary.** Because the course cannot be predicted, it has to be watched — and watching means the window is not missed.
+> Source: Jaspers YRJ et al., *Lipidomic biomarkers in plasma correlate with disease severity in adrenoleukodystrophy.* **Communications Medicine** 2024;4:175 · [DOI: 10.1038/s43856-024-00605-9](https://doi.org/10.1038/s43856-024-00605-9)
 
 > **If you have had genetic testing**
 > You can look your variant up in the [ABCD1 Variant Registry](https://adrenoleukodystrophy.info/mutations-and-variants-in-abcd1), which collects *ABCD1* variants reported worldwide and is free and public.
