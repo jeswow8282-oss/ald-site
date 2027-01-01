@@ -46,7 +46,9 @@ Identical twins share their genetic information. That one may progress to cerebr
 
 So it is not possible to look at a genetic test result and say that a child will, or will not, develop cerebral disease. **No one can.** Any source offering that prediction is worth checking carefully.
 
-**The blood test does not predict it either.** In a 2026 German cohort of 364 adult patients, mean plasma C26:0 in untreated patients bore no relation to the age at which symptoms began (men ρ = 0.013, women ρ = −0.179; neither statistically significant). Patients in the highest range did show a tendency to progress somewhat faster, but the effect was small and the variation between individuals large, and the authors concluded that **VLCFA levels are of limited prognostic use for an individual patient.**
+**Plasma total C26:0 does not predict it either.** In a 2026 German cohort of 364 adult patients, mean plasma C26:0 in untreated patients bore no relation to the age at which symptoms began (men ρ = 0.013, women ρ = −0.179; neither statistically significant). Patients in the highest range did show a tendency to progress somewhat faster, but the effect was small and the variation between individuals large, and the authors concluded that **VLCFA levels are of limited prognostic use for an individual patient.**
+
+**The picture differs by what is measured.** More recent work on age-adjusted **C26:0-LPC** rather than total C26:0 has reported a correlation between levels and severity in large cohorts, and there is ongoing work on using it to stratify risk at newborn screening. But **stratifying the risk of a group is not the same as predicting the course of one person.** No test is yet established as telling an individual what lies ahead.
 
 Cruel as it sounds, this has a practical consequence. **It is precisely why periodic brain MRI surveillance is necessary.** Because the course cannot be predicted, it has to be watched — and watching means the window is not missed.
 
@@ -165,6 +167,6 @@ This is not about wording. **Being called a carrier removes a person from clinic
 
 *Based on the 2022 international consensus recommendations (*Neurology*) and published research. Sources are indicated in the text.*
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 1 January 2027*
 
 *This page provides general medical information and does not replace care for an individual patient.*

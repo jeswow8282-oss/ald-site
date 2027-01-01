@@ -87,7 +87,7 @@ Adrenal function testing and neurological follow-up continue after transplantati
 
 Leriglitazone (**NEZGLYAL**) is a brain-penetrant selective PPARγ agonist — **the first drug approved in Europe for the treatment of cerebral ALD.**
 
-### Current status (October 2026)
+### Current status (January 2027)
 
 **On 21 September 2026 the European Commission granted marketing authorisation** (under exceptional circumstances), following a positive opinion from the CHMP of the European Medicines Agency on 23 July 2026. The authorisation is valid in all 27 EU member states and in Norway, Iceland and Liechtenstein.
 
@@ -110,13 +110,19 @@ This route is used where comprehensive data cannot be obtained by conventional m
 
 ### The evidence
 
-- **NEXUS** (phase 2/3) — paediatric patients with cerebral disease were **clinically and radiologically stable after more than 96 weeks of treatment**, or up to a visit prior to transplantation
+- **NEXUS** (phase 2/3, open-label, no control arm) — **7 of the 20 evaluable patients (35%)** showed no clinical or radiological progression through week 96 or the last visit before transplantation. Among those with **non-enhancing lesions — the group covered by the authorisation — it was 6 of 9.** Of the 23 patients enrolled, **14 went on to receive a transplant or gene therapy.**
 - Real-world data from compassionate use programmes
 - **More than 170 patients with cerebral disease treated to date**
 
+> The rate of spontaneous arrest used as the comparator in the assessment was 10%.
+
+### Known adverse effects
+
+The European product information classifies **oedema as "very common"** and weight increase as "common" (8.7% in children), and carries warnings on fluid retention and cardiac failure.
+
 ### Development and supply
 
-Leriglitazone was developed by **Minoryx Therapeutics** (Spain). **Neuraxpharm** holds the exclusive European licence. The first launch is planned in Germany by the end of 2026; other countries follow national reimbursement negotiations.
+Leriglitazone was developed by **Minoryx Therapeutics** (Spain). Since **November 2026 the European marketing authorisation is held by Neuraxpharm.** A first launch was announced for Germany by the end of 2026, but **as of January 2027 we have not found any announcement that it has launched.** Other countries follow national reimbursement negotiations.
 
 ### Does it apply to adults with AMN
 
@@ -381,6 +387,6 @@ Section 9, *Still in the laboratory*, draws on presentations at the **ALD Connec
 
 ---
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 1 January 2027*
 
 *This page provides general medical information and does not replace care for an individual patient. Treatment decisions should be made with your treating clinicians.*

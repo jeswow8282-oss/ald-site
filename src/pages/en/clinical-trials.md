@@ -15,7 +15,7 @@ Clinical trials in ALD that are recruiting or otherwise active, compiled from re
 
 <!-- 갱신블록 -->
 
-Of the 74 ALD-related studies registered on ClinicalTrials.gov, **not one has a study site in Korea.**
+Of the 75 ALD-related studies registered on ClinicalTrials.gov, **not one has a study site in Korea.**
 
 This is more than an inconvenience. It means Korean patients will reach new treatments **last**. For a sponsor to consider Korea as a trial location, there has to be **data on how many patients there are and what condition they are in**. The number registered under national health insurance [can be established — 138](/en/survey-2016#registered-ald-patients-in-korea) — but there are no data on what condition those people are in or what treatment they are receiving.
 
@@ -86,7 +86,9 @@ A **phase 1** trial in inherited metabolic diseases, combining cord blood transp
 
 ### Epidural spinal cord stimulation for lower-limb impairment in AMN
 
-`RECRUITING` · Third Military Medical University (China) · Started February 2025
+**4 of the 10 planned participants were enrolled before recruitment closed.** The investigators stated that this was sufficient for an initial proof-of-concept assessment. The study ended on 6 July 2026 and results have not been posted.
+
+`TERMINATED` · Third Military Medical University (China) · Started February 2025, ended July 2026
 → [NCT06796920](https://clinicaltrials.gov/study/NCT06796920)
 
 ### Home exercise for individuals with neurodegenerative disease
@@ -130,7 +132,7 @@ Filtering by `RECRUITING` shows only studies currently open to enrolment.
 
 This page covers studies that are **currently active.** Drug programmes that were developed for ALD and then stopped are set out separately.
 
-→ **[Drug programmes that stalled](/en/stalled-drugs)** — how far four programmes went and why they stopped. Not one of them stopped because the drug failed.
+→ **[Drug programmes that stalled](/en/stalled-drugs)** — how far five programmes went and why they stopped. Not one of them stopped because the drug failed.
 
 ---
 
@@ -142,9 +144,10 @@ This page covers studies that are **currently active.** Drug programmes that wer
 | `NOT_YET_RECRUITING` | Registered but enrolment has not opened |
 | `ENROLLING_BY_INVITATION` | Enrolling selected participants only |
 | `ACTIVE_NOT_RECRUITING` | Running, but enrolment has closed |
+| `TERMINATED` | Enrolment and conduct ended earlier than planned |
 
 ---
 
-*Compiled from ClinicalTrials.gov registrations as of 7 August 2026. Trial status and eligibility change frequently.*
+*Compiled from ClinicalTrials.gov registrations as of 1 January 2027. Trial status and eligibility change frequently.*
 
-*Last reviewed: 3 December 2026*
+*Last reviewed: 1 January 2027*

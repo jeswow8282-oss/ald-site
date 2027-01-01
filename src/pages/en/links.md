@@ -28,10 +28,11 @@ Its editorial board:
 
 ### What it holds
 
-- **Clinical & Diagnosis** — disease overview, newborn screening, clinical presentations
-- **Treatment options** — adrenal insufficiency management, haematopoietic stem cell transplantation, gene therapy
-- **Variants & Biochemistry** — genetic and biochemical background
-- Translations in Spanish, German, French and Dutch
+- Disease overview and clinical presentations
+- The ***ABCD1* variant database** and variant map
+- **Grey Zone** — variants whose pathogenicity is not clear-cut
+- **Newborn screening map** — status by country and by US state
+- Translations in Spanish, French and German
 
 ---
 
@@ -122,4 +123,4 @@ The baseline for the medical content on this site.
 
 ---
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 1 January 2027*

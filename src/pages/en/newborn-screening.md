@@ -44,15 +44,17 @@ The second tier exists to reduce false positives. A first-tier flag does not mea
 
 ## 3. Where the world stands
 
-**United States** — ALD was added to the Recommended Uniform Screening Panel (RUSP) in 2016. **47 states and Washington D.C. now screen.** New York was first, in 2013.
+**United States** — ALD was added to the Recommended Uniform Screening Panel (RUSP) in 2016. **48 states and Washington D.C. now screen** (North Dakota joined in February 2026). New York was first, in 2013; Alaska and Louisiana are the two states not yet screening.
 
-**Taiwan** — included in the national programme, following a pilot of 38,058 newborns in 2016–2017.
+**Taiwan** — screening has been carried out **since 2016 by the newborn screening centre at National Taiwan University Hospital**, which covers roughly 30–35% of births nationwide, following a pilot of 38,058 newborns in 2016–2017. Whether this has become a nationwide programme has not been established.
 
-**The Netherlands** — included in the national screening programme.
+**The Netherlands** — screening nationwide since 1 October 2023, **in boys only.**
 
 **Japan and Italy** — pilot programmes are running.
 
 **Korea** — there is no programme that names the disease, but **ALD is in fact being screened for** in laboratory panels. See below.
+
+> Status by country and by US state was checked against the [ALD newborn screening world map](https://adrenoleukodystrophy.info/ald-nbs-world.html) (November 2026 edition) and a systematic review of screening programmes (*Int J Neonatal Screen* 2026;12:80).
 
 ## 4. Korea — screening happens, but not as a named programme
 
@@ -183,7 +185,7 @@ Girls carrying an *ABCD1* variant are at essentially no risk of cerebral disease
 
 - ALD is a rare disease in which **the timing of detection determines the outcome**
 - The method is established, and **adds no burden to the infant**
-- The United States, Taiwan and the Netherlands screen as national programmes; Japan and Italy are piloting
+- The United States and the Netherlands screen nationally, Taiwan at some screening centres; Japan and Italy are piloting
 - **ALD is in fact being screened for in Korea as well.** There is no programme that names the disease, and ALD is absent from the test composition set out in the benefit regulation, but **C26:0-LPC is measured in laboratory screening panels and no separate cost was charged to the family.** Whether every laboratory does so has not been established
 - Introduction has to be designed **together with the surveillance that follows it**
 
@@ -191,6 +193,6 @@ Girls carrying an *ABCD1* variant are at essentially no risk of cerebral disease
 
 *Based on the 2022 international consensus recommendations (*Neurology*), the Korean Ministry of Health and Welfare's 2026 Maternal and Child Health Programme Guide, the health insurance benefit criteria (Nu-519, MOHW Notice 2025-133), the Ministry's written reply of 24 December 2026 (petition 1AA-2611-1049268), and published research. Sources are indicated in the text.*
 
-*Last reviewed: 25 December 2026*
+*Last reviewed: 1 January 2027*
 
 *This page provides general medical information and does not replace care for an individual patient.*

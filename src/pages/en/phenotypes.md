@@ -90,7 +90,7 @@ They are not. A woman carrying an *ABCD1* variant is a patient. The proportion r
 
 **"The genetic result tells you which form it will be"**
 
-It does not. No consistent relationship between variant type and phenotype has been established, and identical twins have been reported to follow different courses. Plasma fatty acid levels do not predict it either.
+It does not. No consistent relationship between variant type and phenotype has been established, and identical twins have been reported to follow different courses. Plasma total C26:0 does not predict it either.
 → [Why it happens, and why it differs between people](/en/pathogenesis)
 
 ---
@@ -109,6 +109,6 @@ It does not. No consistent relationship between variant type and phenotype has b
 
 *Based on the 2022 international consensus recommendations (*Neurology*) and the studies cited on each phenotype page, where the sources for these figures are given.*
 
-*Last reviewed: 11 November 2026*
+*Last reviewed: 1 January 2027*
 
 *This page provides general medical information and does not replace care for an individual patient.*
